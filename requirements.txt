@@ -1,0 +1,23 @@
+# ========== 后端框架 ==========
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
+# ========== LangChain 兼容组合（关键！不用 langchain-ollama） ==========
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core==0.1.52
+
+# ========== 向量数据库 ==========
+chromadb==0.4.22
+
+# ========== 用户认证 ==========
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose==3.3.0
+python-dotenv==1.0.1
+
+pydantic-settings==2.1.0
+
+# ========== 可选：本地嵌入模型（如果不用 Ollama 做嵌入可先注释） ==========
+# sentence-transformers==2.2.2

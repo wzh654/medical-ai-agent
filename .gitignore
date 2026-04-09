@@ -1,0 +1,20 @@
+# Conda 环境
+environment.yml
+*.conda
+
+# 虚拟环境
+venv/
+.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 数据库文件（隐私数据不上传）
+*.db
+*.sqlite
+chroma_db/
+
+# 系统文件
+.DS_Store
